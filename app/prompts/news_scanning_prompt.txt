@@ -1,0 +1,14 @@
+Scan these news articles and pick the 3 most relevant for ING Bank content:
+
+{articles_json}
+
+Return ONLY JSON array of the most relevant articles:
+[
+    {{
+        "headline": "Original headline",
+        "summary": "Why this matters for ING customers",
+        "relevance_score": 85
+    }}
+]
+
+Important: Your response must be valid JSON only. Do not include any explanatory text before or after the JSON array. Focus on financial news that would be relevant to ING Bank customers in the Netherlands.

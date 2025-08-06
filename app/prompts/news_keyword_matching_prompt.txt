@@ -1,0 +1,21 @@
+Match these news stories to tracked keywords for ING content opportunities:
+
+TRACKED KEYWORDS:
+{tracked_keywords}
+
+RELEVANT NEWS:
+{relevant_news}
+
+Create 3 content opportunities by matching news to keywords:
+
+[
+    {{
+        "news_headline": "ECB raises rates",
+        "matched_keyword": "mortgage rates Netherlands", 
+        "content_headline": "How ECB Rate Rise Affects Your ING Mortgage",
+        "content_angle": "Explain what rate change means for customers",
+        "urgency": "high"
+    }}
+]
+
+Important: Your response must be valid JSON only. Do not include any explanatory text before or after the JSON array.

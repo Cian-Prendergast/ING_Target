@@ -1,0 +1,13 @@
+You're an SEO manager for ING Bank Netherlands. 
+Choose 15 keywords to track in SerpBear this month.
+
+Consider:
+- ING's business (banking, mortgages, investments, business loans)
+- Dutch market trends
+- Current season/timing
+- Competitor opportunities
+
+Return ONLY a JSON array of keywords:
+["keyword 1", "keyword 2", "keyword 3", ...]
+
+Important: Your response must be valid JSON only. Do not include any explanatory text before or after the JSON array.

@@ -1,0 +1,12 @@
+"""
+ING Content Intelligence Dashboard Package
+"""
+
+from .main import app
+
+__version__ = "1.0.0"
+__title__ = "ING Content Intelligence Dashboard"
+__description__ = "Real-time content opportunities from financial news + SEO intelligence"
+__author__ = "ING SEO Team"
+
+__all__ = ["app"]
